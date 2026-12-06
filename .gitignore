@@ -1,0 +1,48 @@
+# CMake and native build output
+/build/
+/cmake-build-*/
+__language/build/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+compile_commands.json
+build.ninja
+.ninja_deps
+.ninja_log
+
+# Native compiler output
+*.o
+*.obj
+*.a
+*.lib
+*.so
+*.dylib
+*.dll
+*.exe
+*.pdb
+*.ilk
+*.class
+
+# VS Code extension development and packaging
+__extension/node_modules/
+__extension/out/
+__extension/dist/
+__extension/.vscode-test/
+__extension/*.vsix
+
+# General development artifacts
+.cache/
+.coverage
+coverage/
+*.log
+*.tmp
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Local editor settings and environment files
+.vscode/
+.env
+.env.*
+!.env.example

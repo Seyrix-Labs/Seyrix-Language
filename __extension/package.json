@@ -1,0 +1,27 @@
+{
+  "name": "seyrix-language-support",
+  "displayName": "Seyrix Language Support",
+  "description": "Recognizes .sey files as Seyrix source files.",
+  "version": "0.0.1",
+  "publisher": "seyrix",
+  "engines": {
+    "vscode": "^1.90.0"
+  },
+  "categories": [
+    "Programming Languages"
+  ],
+  "contributes": {
+    "languages": [
+      {
+        "id": "seyrix",
+        "aliases": [
+          "Seyrix",
+          "seyrix"
+        ],
+        "extensions": [
+          ".sey"
+        ]
+      }
+    ]
+  }
+}
