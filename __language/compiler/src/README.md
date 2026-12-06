@@ -1,3 +1,3 @@
 # Compiler source location
 
-Future compiler implementation source belongs here once the implementation language and architecture are approved. Phase 0 intentionally adds no compiler source or build system.
+Future compiler implementation source belongs here once the implementation language and architecture are approved. No compiler source or build system is present; Phase 1 remains focused on requirements and design.

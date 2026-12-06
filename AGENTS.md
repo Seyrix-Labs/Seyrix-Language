@@ -24,4 +24,4 @@ These instructions apply to work throughout the Seyrix repository.
 
 ## Language design authority
 
-The established project decisions and candidate proposals are listed in the root README. The specification outline is deliberately non-normative. Significant decisions about syntax, semantics, safety guarantees, ABI, targets, or toolchain require project-owner agreement before they are treated as final.
+The established project decisions and candidate proposals are listed in the root README. Owner-approved requirements in the specification are authoritative within their stated scope; its outline and unresolved questions are non-normative. Significant decisions about syntax, semantics, safety guarantees, ABI, targets, or toolchain require project-owner agreement before they are treated as final.

@@ -1,5 +1,5 @@
 # Language workspace
 
-This directory contains the planned implementation and language materials for Seyrix. The subdirectories reserve focused homes for compiler source, the standard library, runtime, developer tooling, specification, documentation, examples, tests, and future benchmarks.
+This directory contains the language materials and reserved implementation areas for Seyrix. The subdirectories provide focused homes for compiler source, the standard library, runtime, developer tooling, specification, documentation, examples, tests, and future benchmarks.
 
-The directories are organizational only at this stage. No language syntax, compiler architecture, or component boundary is finalized here. See the root README and `docs/architecture.md` for the current status.
+The project is in Phase 1 — In Progress. The language direction, limited standard output surface, and Phase 1.1 high-level primitive type design are approved; remaining normative details, full language syntax and semantics, compiler architecture, and component boundaries remain under design. No compiler, runtime, or standard library is implemented. See the root README, `specification/README.md`, and `docs/architecture.md` for current status.

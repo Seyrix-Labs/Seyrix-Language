@@ -4,11 +4,15 @@ This roadmap is an initial planning aid. Sequence, scope, and technical choices 
 
 ## Phase 0 — Project foundation
 
-Establish repository structure, project guidance, documentation outlines, an ADR process, and VS Code recognition of `.sey` files. No language implementation is in scope.
+Completed: establish repository structure, project guidance, documentation outlines, an ADR process, and VS Code recognition of `.sey` files. No language implementation was in scope.
 
-## Phase 1 — Requirements and language design
+## Phase 1 — Requirements and language design — In Progress
 
-Clarify initial users and target environments. Design and review syntax, type and control-flow behavior, memory/resource safety, error handling, modules, generics, interoperability, and compatibility policy. Record owner-approved decisions before treating them as specification.
+Record approved language direction, standard output requirements, and high-level primitive type design; clarify initial users and target environments; and design and review remaining syntax, type and control-flow behavior, memory/resource safety, error handling, modules, generics, interoperability, and compatibility policy. The owner-approved decisions are recorded in ADRs 0001, 0002, and 0003. Phase 1 remains in progress until the project owner has approved the remaining architectural decisions.
+
+### Phase 1.1 — Primitive type design — Approved (high-level decisions)
+
+ADR 0003 approves the primitive type aliases and extended integer types, checked integer arithmetic by default, exactness-preserving implicit numeric conversions, numeric literal formats and context-aware typing, IEEE 754 binary32/binary64 with strict semantics by default and explicit fast-math, and `char` as a Unicode scalar value with UTF-8 `string` encoding. Normative details remain open as listed in the language specification. The proposed `i32` and `f64` defaults for uncontextualized numeric literals are not normative requirements.
 
 ## Phase 2 — Toolchain evaluation
 
@@ -36,4 +40,4 @@ Define conformance and compatibility policy, security review, distribution, and 
 
 ## Progress rule
 
-Phase transitions depend on reviewed requirements and owner-approved decisions. The presence of a directory or candidate technology does not mean that phase or feature has been implemented.
+Phase transitions depend on reviewed requirements and owner-approved decisions. The presence of a directory or candidate technology does not mean that phase or feature has been implemented. Phase 1 cannot close until the project owner approves its remaining architectural decisions.
